@@ -1,0 +1,25 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "name": "Shane Alam",
+      "city": "Amroha",
+      "course": "Mern-Stack-Developer",
+      "Institute": "ducat ai school"
+    },
+    {
+      "id": "3",
+      "name": "Kunal Sahou",
+      "city": "Hydrabad",
+      "course": "Data analytics",
+      "Institute": "ducat ai school"
+    },
+    {
+      "id": "68d8",
+      "name": "Rahul",
+      "city": "Rajasthan",
+      "course": "AI ML",
+      "Institute": "Ducat AI"
+    }
+  ]
+}
